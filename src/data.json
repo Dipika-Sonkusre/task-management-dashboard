@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Update dashboard design",
+    "description": "Implement new analytics charts and improve mobile responsiveness",
+    "priority": "high",
+    "dueDate": "2025-01-25",
+    "status": "in-progress",
+    "assignee": "Sarah K."
+  },
+  {
+    "id": 2,
+    "title": "Write API documentation",
+    "description": "Document new endpoints and include usage examples",
+    "priority": "medium",
+    "dueDate": "2025-01-24",
+    "status": "pending",
+    "assignee": "Mike R."
+  },
+  {
+    "id": 3,
+    "title": "Fix login bug",
+    "description": "Address authentication issues on Safari browsers",
+    "priority": "high",
+    "dueDate": "2025-01-23",
+    "status": "completed",
+    "assignee": "John D."
+  }
+]
